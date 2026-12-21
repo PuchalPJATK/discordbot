@@ -199,11 +199,12 @@ Open that address in a browser. It should display:
 
 ```text
 
-Discord bot is running!
+Working
 
 ```
-
+Or any other text from webserver.py
   
+
 
 If the deployment fails, check the Render logs and make sure the dependency names, file paths, start command and environment variable are correct.
 
