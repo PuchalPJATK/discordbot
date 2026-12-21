@@ -125,8 +125,8 @@ import os
 #on top
   
 
-TOKEN = os.environ['token']
-#instead of TOKEN = "actual token"
+TOKEN = os.environ['TOKEN']
+#instead of TOKEN = "*actual token*"
 
 bot.run(TOKEN)
 
