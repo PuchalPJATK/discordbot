@@ -229,12 +229,11 @@ UptimeRobot will send regular HTTP requests to the Render address.
 5. Paste your Render URL, including `https://`, for example:
 
   
+```text
 
-   ```text
+https://your-service-name.onrender.com/
 
-   https://your-service-name.onrender.com/
-
-   ```
+```
 
   
 
